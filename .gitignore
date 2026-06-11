@@ -1,0 +1,75 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+.tox/
+.venv/
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# 项目中间产物
+test_swap/
+real_swap/
+real_swap2/
+real_swap3/
+real_swap4/
+real_swap_agent/
+output/
+5d0b29235095f3be01a04aa66a5d40b5_scenes/
+*.mp4
+*.mov
+*.avi
+!docs/**/*.mp4
+
+# 用户数据 / 鉴权
+.env
+.env.local
+~/.swap_agent.env
+~/.face_swap.env
+*.key
+*.pem
+secrets/
+
+# 临时文件
+*.tmp
+*.bak
+*.log
+/tmp/
+__pycache__/
+.cache/
+
+# 大文件 / 模型权重
+*.pb
+*.pbtxt
+weights/
+checkpoints/
+*.h5
+*.hdf5
+*.onnx
+*.tflite
+*.pth
+*.pt
+*.ckpt
+*.bin
+!TransNetV2/inference/transnetv2-weights/
+
+# 上传缓存
+uploads/
+*.upload

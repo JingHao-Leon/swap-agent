@@ -1,0 +1,17 @@
+# Web 框架
+fastapi>=0.110,<0.120
+uvicorn[standard]>=0.27
+python-multipart>=0.0.9
+pydantic>=2.0
+
+# 视频处理
+numpy>=1.26
+opencv-python>=4.8
+Pillow>=10.0
+
+# API 鉴权
+PyJWT>=2.8
+requests>=2.31
+
+# Scene detection 自研
+# (无外部依赖)
