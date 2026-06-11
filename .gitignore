@@ -73,3 +73,4 @@ checkpoints/
 # 上传缓存
 uploads/
 *.upload
+.github/
